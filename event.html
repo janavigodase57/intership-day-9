@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handling Example</title>
+</head>
+<body>
+
+    <button id="myButton">Click Me</button>
+    <p id="message"></p>
+
+    <script>
+        // Get references to the elements
+        const button = document.getElementById("myButton");
+        const message = document.getElementById("message");
+
+        // Attach an event listener
+        button.addEventListener("click", function() {
+            message.textContent = "Button was clicked!";
+        });
+    </script>
+
+</body>
+</html>
